@@ -1,0 +1,23 @@
+{
+  "name": "superpowers-zh-marketplace",
+  "owner": {
+    "name": "liuxu",
+    "url": "https://github.com/theSept"
+  },
+  "metadata": {
+    "description": "Skills, workflows, and productivity tools",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "superpowers-zh",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/theSept/superpowers-zh.git"
+      },
+      "description": "核心技术库：TDD、调试、协作模式以及经过验证的技术",
+      "version": "1.2.1",
+      "strict": true
+    }
+  ]
+}
